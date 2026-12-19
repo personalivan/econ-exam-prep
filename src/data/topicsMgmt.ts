@@ -49,8 +49,8 @@ export const TOPICS_MGMT: TopicContent[] = [
       '[21] Менеджмент под ред. Трачука, Саяпиной — введение (подходы, функции)',
     ],
     videos: [
-      { title: 'Основы менеджмента', url: 'https://www.youtube.com/results?search_query=основы+менеджмента+лекция+функции+управления', channel: 'поиск' },
-      { title: 'Школы и подходы менеджмента', url: 'https://www.youtube.com/results?search_query=подходы+к+менеджменту+процессный+системный+ситуационный', channel: 'поиск' },
+      { title: 'Лекция Теория Научного Управления', url: 'https://www.youtube.com/watch?v=Zk1pkyNykDk', channel: 'Лекции Чиркова Тамара Валерьевна' },
+      { title: 'Эволюция управленческой мысли', url: 'https://www.youtube.com/watch?v=gl3uX9ttJ-E', channel: 'Популярная экономика АмГПГУ' },
     ],
   },
   {
@@ -93,8 +93,8 @@ export const TOPICS_MGMT: TopicContent[] = [
       '[22] Теория организации под ред. Трачука — законы развития организаций, среда',
     ],
     videos: [
-      { title: 'Внешняя и внутренняя среда организации', url: 'https://www.youtube.com/results?search_query=внешняя+внутренняя+среда+организации+менеджмент', channel: 'поиск' },
-      { title: 'Организационная культура', url: 'https://www.youtube.com/results?search_query=организационная+культура+менеджмент', channel: 'поиск' },
+      { title: 'Видеолекция_1 Организация как система', url: 'https://www.youtube.com/watch?v=B71_9QVs5KU', channel: 'ezDec' },
+      { title: 'Теория организации. Лекция 1. Организация как процесс и как структура', url: 'https://www.youtube.com/watch?v=AF7LaHUfX30', channel: 'Ivan Pivovarov' },
     ],
   },
   {
@@ -148,8 +148,8 @@ export const TOPICS_MGMT: TopicContent[] = [
       '[21] Менеджмент под ред. Трачука — оргструктуры, функции менеджмента',
     ],
     videos: [
-      { title: 'Функции менеджмента', url: 'https://www.youtube.com/results?search_query=функции+менеджмента+планирование+организация+мотивация+контроль', channel: 'поиск' },
-      { title: 'Теории мотивации', url: 'https://www.youtube.com/results?search_query=теории+мотивации+маслоу+герцберг+врум', channel: 'поиск' },
+      { title: 'Менеджмент. Урок 3. Функции менеджмента. Часть 1', url: 'https://www.youtube.com/watch?v=0RNndwwtJ-8', channel: 'Образование для всех' },
+      { title: 'Лекция Функции Управления', url: 'https://www.youtube.com/watch?v=W2J2E6fK8NA', channel: 'Лекции Чиркова Тамара Валерьевна' },
     ],
   },
   {
@@ -197,8 +197,9 @@ export const TOPICS_MGMT: TopicContent[] = [
       '[22] Теория организации — жизненный цикл организации',
     ],
     videos: [
-      { title: 'Стратегический менеджмент', url: 'https://www.youtube.com/results?search_query=стратегический+менеджмент+миссия+цели+стратегия', channel: 'поиск' },
-      { title: 'Матрица BCG и Ансоффа', url: 'https://www.youtube.com/results?search_query=матрица+bcg+матрица+ансоффа', channel: 'поиск' },
+      { title: 'Стратегический менеджмент. Лекция 2 «Типы стратегий».', url: 'https://www.youtube.com/watch?v=2dDKBWQAP-0', channel: 'Казахская Академия труда и социальных отношений' },
+      { title: 'Стратегический менеджмент. Лекция 10 «5 базовых конкурентных стратегий».', url: 'https://www.youtube.com/watch?v=W7T5JkKOZwM', channel: 'Казахская Академия труда и социальных отношений' },
+      { title: 'SWOT и TOWS: как перейти от описания фактов к созданию стратегии?  | Людмила Крохина', url: 'https://www.youtube.com/watch?v=nRbTcO5zdNE', channel: 'RADAR.Школа' },
     ],
   },
   {
@@ -242,8 +243,9 @@ export const TOPICS_MGMT: TopicContent[] = [
       '[21] Менеджмент под ред. Трачука — принятие решений, власть и лидерство',
     ],
     videos: [
-      { title: 'Управленческие решения', url: 'https://www.youtube.com/results?search_query=управленческие+решения+этапы+методы', channel: 'поиск' },
-      { title: 'Теории лидерства', url: 'https://www.youtube.com/results?search_query=теории+лидерства+стили+руководства+менеджмент', channel: 'поиск' },
+      { title: 'Менеджмент. Лекция 4. Построение организационных структур', url: 'https://www.youtube.com/watch?v=q9kF-j0lspk', channel: 'Образование для всех' },
+      { title: 'Лекция 3. Организационные структуры управления', url: 'https://www.youtube.com/watch?v=q0jMww2QgYY', channel: 'Ivan Pivovarov' },
+      { title: 'Типы организационных структур', url: 'https://www.youtube.com/watch?v=ihLPZx6ZWfA', channel: 'Русская Школа Управления' },
     ],
   },
   {
@@ -290,8 +292,8 @@ export const TOPICS_MGMT: TopicContent[] = [
       '[21] Менеджмент под ред. Трачука — организационное поведение',
     ],
     videos: [
-      { title: 'Конфликты в организации', url: 'https://www.youtube.com/results?search_query=конфликты+в+организации+методы+разрешения', channel: 'поиск' },
-      { title: 'Командообразование', url: 'https://www.youtube.com/results?search_query=командообразование+роли+белбина+этапы', channel: 'поиск' },
+      { title: 'Основы управления персоналом. Лекция 1. Теоретические основы', url: 'https://www.youtube.com/watch?v=nCjvC1bLeJQ', channel: 'Ivan Pivovarov' },
+      { title: 'Управление персоналом', url: 'https://www.youtube.com/watch?v=SnsFbroJqVE', channel: 'Образование для всех' },
     ],
   },
   {
@@ -330,8 +332,8 @@ export const TOPICS_MGMT: TopicContent[] = [
       '[21] Менеджмент под ред. Трачука — информационное обеспечение',
     ],
     videos: [
-      { title: 'Коммуникации в менеджменте', url: 'https://www.youtube.com/results?search_query=коммуникации+в+менеджменте+коммуникационный+процесс', channel: 'поиск' },
-      { title: 'Управление знаниями', url: 'https://www.youtube.com/results?search_query=управление+знаниями+организации', channel: 'поиск' },
+      { title: 'Теории мотивации  Часть 1  Содержательные теории мотивации', url: 'https://www.youtube.com/watch?v=iQfqZ5XAWtw', channel: 'Светлана Епанчинцева' },
+      { title: 'Пирамида Маслоу: пойми себя и поймёшь окружающий мир', url: 'https://www.youtube.com/watch?v=jJcCmJftt_k', channel: 'Old School Психология' },
     ],
   },
   {
@@ -368,8 +370,8 @@ export const TOPICS_MGMT: TopicContent[] = [
       '[21] Менеджмент под ред. Трачука — ответственность и этика менеджмента',
     ],
     videos: [
-      { title: 'Эффективность менеджмента', url: 'https://www.youtube.com/results?search_query=эффективность+менеджмента+критерии', channel: 'поиск' },
-      { title: 'Корпоративная социальная ответственность', url: 'https://www.youtube.com/results?search_query=корпоративная+социальная+ответственность+менеджмент', channel: 'поиск' },
+      { title: 'Управление конфликтами в команде: ненасильственное общение для руководителя | Светлана Ходукина', url: 'https://www.youtube.com/watch?v=bLi3YMkcMg0', channel: 'ProУправление. Александр Шумилин про управление' },
+      { title: 'Открытая лекция: "Делегирование и контроль"', url: 'https://www.youtube.com/watch?v=mHDKFPtpOLI', channel: 'Медицинский Корпоративный Университет' },
     ],
   },
   {
@@ -413,8 +415,9 @@ export const TOPICS_MGMT: TopicContent[] = [
       '[20] Масленников — BSC и стратегия устойчивого развития',
     ],
     videos: [
-      { title: 'ESG и устойчивое развитие', url: 'https://www.youtube.com/results?search_query=ESG+критерии+устойчивое+развитие+бизнес', channel: 'поиск' },
-      { title: 'Стейкхолдеры компании', url: 'https://www.youtube.com/results?search_query=стейкхолдеры+анализ+менеджмент', channel: 'поиск' },
+      { title: 'Управление изменениями: почему сотрудники сопротивляются. Модели ADKAR и Коттера | Евгений Теруков', url: 'https://www.youtube.com/watch?v=4yXMh3pmU9k', channel: 'ProУправление. Александр Шумилин про управление' },
+      { title: 'Управление изменениями в организации', url: 'https://www.youtube.com/watch?v=R1m5MqB5gwQ', channel: 'Университет Правительства Москвы' },
+      { title: 'Менеджмент. Лекция 6. Пути повышения эффективности менеджмента', url: 'https://www.youtube.com/watch?v=81ry9ACb07E', channel: 'Образование для всех' },
     ],
   },
 ];

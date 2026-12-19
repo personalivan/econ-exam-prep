@@ -45,8 +45,8 @@ export const TOPICS_FIN: TopicContent[] = [
       '[25] Финансы под ред. Дадашева — финансовая система РФ',
     ],
     videos: [
-      { title: 'Сущность и функции финансов', url: 'https://www.youtube.com/results?search_query=сущность+функции+финансов+лекция', channel: 'поиск' },
-      { title: 'Финансовая система России', url: 'https://www.youtube.com/results?search_query=финансовая+система+РФ+звенья', channel: 'поиск' },
+      { title: 'Финансы и финансовая система государства (#01)', url: 'https://www.youtube.com/watch?v=NA4nNDM986M', channel: 'ВШГА МГУ' },
+      { title: 'Понятие и состав финансовой системы РФ (#15)', url: 'https://www.youtube.com/watch?v=7pZr1d5iEW0', channel: 'ВШГА МГУ' },
     ],
   },
   {
@@ -99,8 +99,8 @@ export const TOPICS_FIN: TopicContent[] = [
       '[25] Финансы под ред. Дадашева — бюджетная система и межбюджетные отношения',
     ],
     videos: [
-      { title: 'Бюджетная система РФ', url: 'https://www.youtube.com/results?search_query=бюджетная+система+РФ+уровни+принципы', channel: 'поиск' },
-      { title: 'Межбюджетные трансферты', url: 'https://www.youtube.com/results?search_query=дотации+субсидии+субвенции+разница', channel: 'поиск' },
+      { title: 'Дмитрий Евграфов. "Бюджетная система РФ". лекция №1.', url: 'https://www.youtube.com/watch?v=_eF9WCjDa0I', channel: 'OpenUniverseSkolkovo' },
+      { title: 'Бюджетная система Российской Федерации', url: 'https://www.youtube.com/watch?v=x0KlWjbLwok', channel: 'Институт финансовой грамотности' },
     ],
   },
   {
@@ -156,8 +156,9 @@ export const TOPICS_FIN: TopicContent[] = [
       '[28] Стрельников — финансовый рынок России',
     ],
     videos: [
-      { title: 'Основы финансового менеджмента', url: 'https://www.youtube.com/results?search_query=основы+финансового+менеджмента+лекция', channel: 'поиск' },
-      { title: 'Финансовые коэффициенты', url: 'https://www.youtube.com/results?search_query=финансовые+коэффициенты+ликвидность+рентабельность', channel: 'поиск' },
+      { title: 'Финансовый менеджмент. Лекция 1. Базовые концепции финансового менеджмента', url: 'https://www.youtube.com/watch?v=qri1LRDDJho', channel: 'tea4erman' },
+      { title: 'Корпоративные финансы за 60 минут', url: 'https://www.youtube.com/watch?v=gIe8OkT1Vv4', channel: 'SF Education | Официальный канал компании' },
+      { title: 'Рентабельность продаж и оборачиваемость активов', url: 'https://www.youtube.com/watch?v=3nQmZUJzU6A', channel: 'Бизнес-школа ВЭШ' },
     ],
   },
   {
@@ -199,8 +200,8 @@ export const TOPICS_FIN: TopicContent[] = [
       '[24] Финансы под ред. Семеновой — финансовая политика субъектов',
     ],
     videos: [
-      { title: 'Финансовая политика предприятия', url: 'https://www.youtube.com/results?search_query=финансовая+политика+предприятия', channel: 'поиск' },
-      { title: 'Финансовый анализ компании', url: 'https://www.youtube.com/results?search_query=финансовый+анализ+компании+основы', channel: 'поиск' },
+      { title: 'Открытая лекция «Фондовый рынок или рынок ценных бумаг»', url: 'https://www.youtube.com/watch?v=rJrqOxvktUM', channel: 'Высшая школа экономики — Пермь' },
+      { title: 'Всё что нужно знать инвестору о ценных бумагах', url: 'https://www.youtube.com/watch?v=MAk7Va4q1kI', channel: 'ВШГА МГУ' },
     ],
   },
   {
@@ -244,8 +245,8 @@ export const TOPICS_FIN: TopicContent[] = [
       '[28] Стрельников — финансовый рынок и кредитная система России',
     ],
     videos: [
-      { title: 'Сущность и формы кредита', url: 'https://www.youtube.com/results?search_query=формы+кредита+принципы+кредитования', channel: 'поиск' },
-      { title: 'Кредитная система', url: 'https://www.youtube.com/results?search_query=кредитная+система+банки+структура', channel: 'поиск' },
+      { title: 'Финансы и кредит. Лекция 7. Международные финансово-кредитные отношения', url: 'https://www.youtube.com/watch?v=qKIl4OFKbsE', channel: 'Образование для всех' },
+      { title: '#УЧИМСЯДОМА | Тема: Международные валютные отношения | Лектор: Руслан Сайпудинов |', url: 'https://www.youtube.com/watch?v=bYgLXWxyUTg', channel: 'ДГИ' },
     ],
   },
 ];

@@ -58,8 +58,8 @@ MPL/PL = MPK/PK — предельные продукты на рубль рав
       '[7] Сажина, Чибриков — теория производства и издержек',
     ],
     videos: [
-      { title: 'Издержки производства: FC, VC, MC, ATC', url: 'https://www.youtube.com/results?search_query=издержки+производства+постоянные+переменные+предельные', channel: 'поиск' },
-      { title: 'Эффект масштаба', url: 'https://www.youtube.com/results?search_query=эффект+масштаба+экономика+производство', channel: 'поиск' },
+      { title: '4  Производство и издержки фирмы', url: 'https://www.youtube.com/watch?v=qUMpEXDOw9s', channel: 'Федосий Анисимов' },
+      { title: 'Производственная функция. Вывод функции издержек. Задача фирмы.', url: 'https://www.youtube.com/watch?v=-nmrig60RfU', channel: 'Экономика с Мариной 👩‍🎓' },
     ],
   },
   {
@@ -111,8 +111,9 @@ MPL/PL = MPK/PK — предельные продукты на рубль рав
       '[7] Сажина, Чибриков — рынок совершенной и несовершенной конкуренции',
     ],
     videos: [
-      { title: 'Типы рыночных структур', url: 'https://www.youtube.com/results?search_query=рыночные+структуры+монополия+олигополия+совершенная+конкуренция', channel: 'поиск' },
-      { title: 'Ценовая дискриминация', url: 'https://www.youtube.com/results?search_query=ценовая+дискриминация+степени+микроэкономика', channel: 'поиск' },
+      { title: 'Монополия и совершенная конкуренция. Максимизация прибыли.', url: 'https://www.youtube.com/watch?v=ns3OEw7c5vw', channel: 'Экономика с Мариной 👩‍🎓' },
+      { title: '5.6 Рыночные структуры', url: 'https://www.youtube.com/watch?v=kC4NtKUIAx0', channel: 'AndreShuman' },
+      { title: 'Лекция 3. Чистая монополия. Олигополия. Монополистическая конкуренция. Ценовая дискриминация', url: 'https://www.youtube.com/watch?v=X59Cv6-lppI', channel: 'Math-Tinted Glasses' },
     ],
   },
   {
@@ -171,9 +172,8 @@ MPL/PL = MPK/PK — предельные продукты на рубль рав
       '[7] Сажина, Чибриков — рынок факторов производства',
     ],
     videos: [
-      { title: 'Рынок труда и заработная плата', url: 'https://www.youtube.com/results?search_query=рынок+труда+заработная+плата+микроэкономика', channel: 'поиск' },
-      { title: 'Дисконтирование и инвестиции', url: 'https://www.youtube.com/results?search_query=дисконтированная+стоимость+инвестиции+задачи', channel: 'поиск' },
-      { title: 'Земельная рента', url: 'https://www.youtube.com/results?search_query=земельная+рента+экономика', channel: 'поиск' },
+      { title: 'Микроэкономика. Лекция 6. Рынки факторов производства', url: 'https://www.youtube.com/watch?v=omx-f-c4Q_o', channel: 'Образование для всех' },
+      { title: 'Макроэкономика 3. Производственная функция. Рынок труда. Свойства Short и Long Run', url: 'https://www.youtube.com/watch?v=5u7aK0cyiMg', channel: 'Лекторий ФПМИ' },
     ],
   },
   {
@@ -224,8 +224,8 @@ MPL/PL = MPK/PK — предельные продукты на рубль рав
       '[5] Матвеева — провалы рынка и роль государства',
     ],
     videos: [
-      { title: 'Провалы рынка', url: 'https://www.youtube.com/results?search_query=провалы+рынка+внешние+эффекты+общественные+блага', channel: 'поиск' },
-      { title: 'Кривая Лоренца и коэффициент Джини', url: 'https://www.youtube.com/results?search_query=кривая+лоренца+коэффициент+джини', channel: 'поиск' },
+      { title: 'Микроэкономика 5. Провалы рынка. Экстерналии. Теорема Коуза. Общественные блага', url: 'https://www.youtube.com/watch?v=4McmCcwKkgQ', channel: 'Лекторий ФПМИ' },
+      { title: 'Вмешательство государства. Налоги и субсидии. Лекция.', url: 'https://www.youtube.com/watch?v=biZ0nKxntzo', channel: 'Экономика с Мариной 👩‍🎓' },
     ],
   },
   {
@@ -280,8 +280,8 @@ MPL/PL = MPK/PK — предельные продукты на рубль рав
       '[1], [9] Чередниченко, Селезнев — ВВП и СНС',
     ],
     videos: [
-      { title: 'ВВП и способы его измерения', url: 'https://www.youtube.com/results?search_query=ВВП+методы+расчета+макроэкономика', channel: 'поиск' },
-      { title: 'Система национальных счетов', url: 'https://www.youtube.com/results?search_query=система+национальных+счетов+ВНД+ЧВП', channel: 'поиск' },
+      { title: 'Основные макроэкономические показатели. ВВП, дефлятор, ИПЦ, безработица.', url: 'https://www.youtube.com/watch?v=aOmmazjCwSQ', channel: 'Экономика с Мариной 👩‍🎓' },
+      { title: 'Макроэкономика #7. Смысл ВВП и подходы к макроэкономике', url: 'https://www.youtube.com/watch?v=BiaNny2ebnI', channel: 'New Deal — Экономика и Дефициты' },
     ],
   },
 ];

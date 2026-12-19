@@ -61,8 +61,8 @@ export const TOPICS_ECON_1: TopicContent[] = [
       '[2], [11] Журавлева — введение (структура и этапы)',
     ],
     videos: [
-      { title: 'Экономическая теория: предмет и метод', url: 'https://www.youtube.com/results?search_query=предмет+и+метод+экономической+теории+лекция', channel: 'поиск' },
-      { title: 'История экономических учений кратко', url: 'https://www.youtube.com/results?search_query=история+экономических+учений+меркантилизм+физиократы+маржинализм', channel: 'поиск' },
+      { title: '1.2. Эволюция предмета экономической теории', url: 'https://www.youtube.com/watch?v=b2VRrcQOMko', channel: 'Юрий Белоножкин' },
+      { title: 'Экономическая теория. Лекция 1. Предмет и метод экономической науки', url: 'https://www.youtube.com/watch?v=Z-dUhUAT5V4', channel: 'Образование для всех' },
     ],
   },
   {
@@ -115,8 +115,8 @@ export const TOPICS_ECON_1: TopicContent[] = [
       '[7] Сажина, Чибриков — гл. 2 (блага, ресурсы, выбор)',
     ],
     videos: [
-      { title: 'Кривая производственных возможностей', url: 'https://www.youtube.com/results?search_query=кривая+производственных+возможностей+задачи', channel: 'поиск' },
-      { title: 'Альтернативные издержки', url: 'https://www.youtube.com/results?search_query=альтернативные+издержки+экономика', channel: 'поиск' },
+      { title: 'Альтернативные издержки. Кривая производственных возможностей', url: 'https://www.youtube.com/watch?v=MLv-oHgNyc4', channel: 'Экономика. Школково Олимпиады' },
+      { title: 'Кривая производственных возможностей (КПВ) и Альтернативные издержки. Теория', url: 'https://www.youtube.com/watch?v=YRnSp1G4_58', channel: 'Экономика с Мариной 👩‍🎓' },
     ],
   },
   {
@@ -167,8 +167,8 @@ export const TOPICS_ECON_1: TopicContent[] = [
       '[2] Журавлева — товарное производство, экономические системы',
     ],
     videos: [
-      { title: 'Экономические системы', url: 'https://www.youtube.com/results?search_query=экономические+системы+рыночная+плановая+традиционная', channel: 'поиск' },
-      { title: 'Функции денег', url: 'https://www.youtube.com/results?search_query=функции+денег+экономика+лекция', channel: 'поиск' },
+      { title: 'Экономическая теория. Лекция 2. Экономические системы и экономическая политика', url: 'https://www.youtube.com/watch?v=ZsUc96J6iWs', channel: 'Образование для всех' },
+      { title: '1.7 Три вопроса экономики и типы экономических систем', url: 'https://www.youtube.com/watch?v=nuyjZ5a82fw', channel: 'AndreShuman' },
     ],
   },
   {
@@ -229,8 +229,9 @@ export const TOPICS_ECON_1: TopicContent[] = [
       '[5] Матвеева — раздел по микроосновам',
     ],
     videos: [
-      { title: 'Спрос и предложение', url: 'https://www.youtube.com/results?search_query=спрос+предложение+рыночное+равновесие+лекция', channel: 'поиск' },
-      { title: 'Эластичность спроса и предложения, задачи', url: 'https://www.youtube.com/results?search_query=эластичность+спроса+задачи+решение', channel: 'поиск' },
+      { title: 'Спрос и предложение. Рыночное равновесие. Излишки потребителя и производителя.', url: 'https://www.youtube.com/watch?v=O0bcvEI2En4', channel: 'Экономика с Мариной 👩‍🎓' },
+      { title: 'Эластичность спроса и предложения. Все виды эластичности за 30 минут!', url: 'https://www.youtube.com/watch?v=0PLq6u-WMdQ', channel: 'Экономика с Мариной 👩‍🎓' },
+      { title: '3.5 Эластичности в экономике', url: 'https://www.youtube.com/watch?v=ZX__ViCVQ3U', channel: 'AndreShuman' },
     ],
   },
   {
@@ -280,8 +281,8 @@ export const TOPICS_ECON_1: TopicContent[] = [
       '[7] Сажина, Чибриков — теория потребительского поведения',
     ],
     videos: [
-      { title: 'Кривые безразличия и оптимум потребителя', url: 'https://www.youtube.com/results?search_query=кривые+безразличия+оптимум+потребителя', channel: 'поиск' },
-      { title: 'Предельная полезность', url: 'https://www.youtube.com/results?search_query=предельная+полезность+закон+убывающей+предельной+полезности', channel: 'поиск' },
+      { title: 'Микроэкономика. Лекция 2. Полезность и теория потребительского выбора', url: 'https://www.youtube.com/watch?v=x_1G537mkoc', channel: 'Образование для всех' },
+      { title: 'Полезность. Бюджетное ограничение и кривая безразличия. Теория.', url: 'https://www.youtube.com/watch?v=yHycsft-cxw', channel: 'Экономика с Мариной 👩‍🎓' },
     ],
   },
 ];

@@ -54,8 +54,8 @@ export const TOPICS_ECON_3: TopicContent[] = [
       '[5] Матвеева — совокупный спрос и предложение',
     ],
     videos: [
-      { title: 'Модель AD–AS', url: 'https://www.youtube.com/results?search_query=совокупный+спрос+совокупное+предложение+модель+AD+AS', channel: 'поиск' },
-      { title: 'Мультипликатор и парадокс бережливости', url: 'https://www.youtube.com/results?search_query=мультипликатор+кейнса+парадокс+бережливости', channel: 'поиск' },
+      { title: '8.4 Экономический цикл  Виды безработицы  Потенциальный ВВП', url: 'https://www.youtube.com/watch?v=KmEsiUtkcbs', channel: 'AndreShuman' },
+      { title: 'Макроэкономика #11. Безработица', url: 'https://www.youtube.com/watch?v=qhtXAlgj3Nc', channel: 'New Deal — Экономика и Дефициты' },
     ],
   },
   {
@@ -113,8 +113,8 @@ export const TOPICS_ECON_3: TopicContent[] = [
       '[16], [17] Батудаева; Серегина — макродинамика',
     ],
     videos: [
-      { title: 'Безработица и закон Оукена', url: 'https://www.youtube.com/results?search_query=безработица+закон+оукена+виды+безработицы', channel: 'поиск' },
-      { title: 'Инфляция и кривая Филлипса', url: 'https://www.youtube.com/results?search_query=инфляция+кривая+филлипса+стагфляция', channel: 'поиск' },
+      { title: 'Инфляция (#10)', url: 'https://www.youtube.com/watch?v=sLCggEr9cNk', channel: 'ВШГА МГУ' },
+      { title: 'Денежно-кредитная политика ЦБ РФ (#19)', url: 'https://www.youtube.com/watch?v=VONEE7JNQ-Q', channel: 'ВШГА МГУ' },
     ],
   },
   {
@@ -169,8 +169,8 @@ export const TOPICS_ECON_3: TopicContent[] = [
       '[3] Агапова, Серёгина — кредитно-денежная политика',
     ],
     videos: [
-      { title: 'Денежный мультипликатор и создание денег', url: 'https://www.youtube.com/results?search_query=банковский+мультипликатор+создание+денег+банками', channel: 'поиск' },
-      { title: 'Кредитно-денежная политика ЦБ', url: 'https://www.youtube.com/results?search_query=кредитно-денежная+политика+центрального+банка+инструменты', channel: 'поиск' },
+      { title: 'Банки и небанковские кредитные организации (лекция 1)', url: 'https://www.youtube.com/watch?v=Bx5nZSx7rCA', channel: 'ФМЦ НИУ ВШЭ' },
+      { title: 'Банковская система  Центральный банк', url: 'https://www.youtube.com/watch?v=4dIW9K8HUBQ', channel: 'Экономика для ...' },
     ],
   },
   {
@@ -218,8 +218,8 @@ export const TOPICS_ECON_3: TopicContent[] = [
       '[1] Чередниченко, Селезнев — бюджетная система и фискальная политика',
     ],
     videos: [
-      { title: 'Фискальная политика', url: 'https://www.youtube.com/results?search_query=фискальная+политика+мультипликаторы+макроэкономика', channel: 'поиск' },
-      { title: 'Бюджетный дефицит и государственный долг', url: 'https://www.youtube.com/results?search_query=бюджетный+дефицит+государственный+долг', channel: 'поиск' },
+      { title: 'Фискальная политика. Мультипликаторы гос. закупок, налогов и трансфертов.', url: 'https://www.youtube.com/watch?v=Zz6Yqdrw0x4', channel: 'Экономика с Мариной 👩‍🎓' },
+      { title: 'Открытая лекция «Государственный бюджет»', url: 'https://www.youtube.com/watch?v=RKNl8nY3FyM', channel: 'Высшая школа экономики — Пермь' },
     ],
   },
   {
@@ -273,8 +273,8 @@ export const TOPICS_ECON_3: TopicContent[] = [
       '[2] Журавлева — мегаэкономика',
     ],
     videos: [
-      { title: 'Сравнительные преимущества и торговля', url: 'https://www.youtube.com/results?search_query=абсолютное+сравнительное+преимущество+международная+торговля', channel: 'поиск' },
-      { title: 'Валютный курс и ППС', url: 'https://www.youtube.com/results?search_query=валютный+курс+паритет+покупательной+способности', channel: 'поиск' },
+      { title: 'Международная макроэкономика и финансы. Лекция Олега Ицхоки', url: 'https://www.youtube.com/watch?v=9njxOO4BqFg', channel: 'Свободный университет' },
+      { title: 'Открытая экономика  Валютный курс, платёжный баланс', url: 'https://www.youtube.com/watch?v=4MCSWq2iPEc', channel: 'МИФИст-экономист' },
     ],
   },
 ];
