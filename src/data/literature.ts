@@ -1,0 +1,33 @@
+import type { LiteratureItem } from '../types';
+
+// Рекомендуемая литература из программы ВИ (раздел IV)
+export const LITERATURE: LiteratureItem[] = [
+  { id: 1, author: 'под ред. Л.Г. Чередниченко, А.З. Селезнева', title: 'Макроэкономика', year: 2024, publisher: 'ИНФРА-М', url: 'https://infra-m.ru/catalog/ekonomika_bukhgalterskiy_uchet_finansy/makroekonomika_15/', section: 'econ' },
+  { id: 2, author: 'Г.П. Журавлева', title: 'Экономическая теория. Макроэкономика-1, 2. Мегаэкономика. Экономика трансформаций', year: 2023, publisher: 'Дашков и К', url: 'https://znanium.ru/catalog/document?id=432285', section: 'econ' },
+  { id: 3, author: 'Т.А. Агапова, С.Ф. Серёгина', title: 'Макроэкономика', year: 2013, publisher: 'МФПУ Синергия', url: 'https://znanium.ru/catalog/document?id=241900', section: 'econ' },
+  { id: 4, author: 'П.И. Гребенников, Л.С. Тарасевич, А.И. Леусский', title: 'Макроэкономика в 2 т. Том 1', year: 2021, publisher: 'Юрайт', url: 'https://urss.ru/cgi-bin/db.pl?lang=Ru&blang=ru&page=Book&id=222365', section: 'econ' },
+  { id: 5, author: 'Т.Ю. Матвеева', title: 'Макроэкономика: учебник для вузов: в 2 ч.', year: 2019, publisher: 'Изд. дом ВШЭ', url: 'https://urss.ru/cgi-bin/db.pl?lang=Ru&blang=ru&page=Book&id=237781', section: 'econ' },
+  { id: 6, author: 'К.Р. Макконнелл, С.Л. Брю, Ш.М. Флинн', title: 'Экономикс: принципы, проблемы и политика', year: 2018, publisher: 'НИЦ ИНФРА-М', url: 'https://znanium.ru/catalog/document?id=303253', section: 'econ' },
+  { id: 7, author: 'М.А. Сажина, Г.Г. Чибриков', title: 'Экономическая теория', year: 2025, publisher: 'ФОРУМ: ИНФРА-М', url: 'https://znanium.ru/catalog/document?id=448343', section: 'econ' },
+  { id: 8, author: 'Е.Ю. Бойцова, Н.К. Вощикова', title: 'Экономическая теория: макроэкономика, микроэкономика. Актуальные проблемы', year: 2026, publisher: 'Юрайт', url: 'https://urait.ru/book/ekonomicheskaya-teoriya-makroekonomika-mikroekonomika-aktualnye-problemy-587426', section: 'econ' },
+  { id: 9, author: 'под ред. Л.Г. Чередниченко, А.З. Селезнева', title: 'Макроэкономика (+ доп. материалы)', year: 2020, publisher: 'ИНФРА-М', url: 'https://znanium.com/catalog/product/1014614', section: 'econ' },
+  { id: 10, author: 'Р.С. Дзарасов, Г.П. Журавлева (ред.)', title: 'Макроэкономика (РЭУ им. Плеханова)', year: 2016, publisher: 'Изд-во РЭУ', section: 'econ' },
+  { id: 11, author: 'под общ. ред. Г.П. Журавлевой', title: 'Экономическая теория. Макроэкономика-1, 2. Мегаэкономика', year: 2023, publisher: 'Дашков и К', url: 'https://znanium.com/catalog/product/2085974', section: 'econ' },
+  { id: 12, author: 'К.Р. Макконнелл, С.Л. Брю, Ш.М. Флинн', title: 'Экономикс: принципы, проблемы и политика (19-е изд.)', year: 2018, publisher: 'ИНФРА-М', url: 'https://znanium.com/catalog/product/944318', section: 'econ' },
+  { id: 13, author: 'А.Ю. Воронин, И.А. Киршин', title: 'Макроэкономика-I', year: 2022, publisher: 'ИНФРА-М', url: 'https://znanium.com/catalog/product/1946540', section: 'econ' },
+  { id: 14, author: 'М.А. Сажина, Г.Г. Чибриков', title: 'Экономическая теория (3-е изд.)', year: 2020, publisher: 'ФОРУМ: ИНФРА-М', url: 'https://znanium.com/catalog/product/1048314', section: 'econ' },
+  { id: 15, author: 'Н.Р. Амирова, Е.В. Бурденко, О.А. Вакурова и др.', title: 'Макроэкономика (РЭУ им. Плеханова)', year: 2022, publisher: 'РЭУ им. Г.В. Плеханова', section: 'econ' },
+  { id: 16, author: 'Л.И. Батудаева, Н.Е. Бондаренко, Е.В. Бурденко и др.', title: 'Макроэкономика (2-е изд.)', year: 2024, publisher: 'ИНФРА-М', section: 'econ' },
+  { id: 17, author: 'под ред. С.Ф. Серегиной', title: 'Макроэкономика (4-е изд.)', year: 2022, publisher: 'Юрайт', section: 'econ' },
+  { id: 18, author: 'Н.Г. Мэнкью, М. Тейлор', title: 'Микроэкономика', year: 2019, publisher: 'Питер', section: 'econ' },
+  { id: 19, author: 'О.С. Виханский, А.И. Наумов', title: 'Менеджмент (7-е изд.)', year: 2024, publisher: 'Магистр: ИНФРА-М', url: 'https://znanium.ru/catalog/product/2139996', section: 'mgmt' },
+  { id: 20, author: 'В.В. Масленников, Ю.В. Ляндау, А.С. Чигров', title: 'Формализация стратегий на основе сбалансированной системы показателей', year: 2021, publisher: 'РУСАЙНС', section: 'mgmt' },
+  { id: 21, author: 'под ред. А.В. Трачука, К.В. Саяпиной', title: 'Менеджмент', year: 2021, publisher: 'Кнорус', url: 'https://book.ru/book/947541', section: 'mgmt' },
+  { id: 22, author: 'под ред. А.В. Трачука', title: 'Теория организации', year: 2024, publisher: 'Кнорус', section: 'mgmt' },
+  { id: 23, author: 'под ред. проф. В.А. Слепова', title: 'Финансы (4-е изд.)', year: 2024, publisher: 'Магистр: ИНФРА-М', url: 'https://znanium.com/catalog/product/2079506', section: 'fin' },
+  { id: 24, author: 'под ред. Н.Н. Семеновой', title: 'Финансы', year: 2023, publisher: 'ИНФРА-М', url: 'https://znanium.com/catalog/product/1456979', section: 'fin' },
+  { id: 25, author: 'под ред. А.З. Дадашева', title: 'Финансы', year: 2023, publisher: 'Вузовский учебник: ИНФРА-М', url: 'https://znanium.com/catalog/product/2124355', section: 'fin' },
+  { id: 26, author: 'В.А. Галанов', title: 'Рынок ценных бумаг (2-е изд.)', year: 2023, publisher: 'ИНФРА-М', url: 'https://znanium.ru/catalog/product/1907501', section: 'fin' },
+  { id: 27, author: 'под ред. В.А. Слепова, А.Ю. Чаловой', title: 'Государственные и муниципальные финансы', year: 2022, publisher: 'КНОРУС', url: 'https://www.book.ru/book/930705', section: 'fin' },
+  { id: 28, author: 'Е.В. Стрельников', title: 'Финансовый рынок России: устойчивость и механизмы реализации стабилизации', year: 2021, publisher: 'Изд-во Урал. ун-та', section: 'fin' },
+];
