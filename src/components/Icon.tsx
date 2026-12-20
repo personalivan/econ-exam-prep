@@ -78,6 +78,13 @@ const ICONS: Record<string, ReactNode> = {
   ),
   check: <path d="M20 6 9 17l-5-5" />,
   arrowRight: <path d="M5 12h14M13 6l6 6-6 6" />,
+  clock: (
+    <>
+      <circle cx="12" cy="12" r="9.5" />
+      <path d="M12 6.5V12l3.5 2" />
+    </>
+  ),
+  x: <path d="M18 6 6 18M6 6l12 12" />,
 };
 
 export type IconName = keyof typeof ICONS;

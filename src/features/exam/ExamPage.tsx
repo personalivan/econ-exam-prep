@@ -3,6 +3,7 @@ import { buildExam, scoreExam } from '../../lib/questions';
 import { addExamResult, recordAnswer } from '../../lib/store';
 import { EXAM } from '../../data/examPlan';
 import { QuizView } from '../quiz/QuizView';
+import { Icon } from '../../components/Icon';
 import type { Question } from '../../types';
 
 type Mode = 'intro' | 'run' | 'review';
@@ -21,6 +22,7 @@ export function ExamPage() {
   const [idx, setIdx] = useState(0);
   const [left, setLeft] = useState(EXAM.totalMinutes * 60);
   const [reviewQ, setReviewQ] = useState<Question | null>(null);
+  const [askFinish, setAskFinish] = useState(false);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const answersRef = useRef<Record<string, number>>({});
 
@@ -92,7 +94,9 @@ export function ExamPage() {
       <div>
         <div className="row spread">
           <span className="chip">{`Задание ${idx + 1} из ${variant.length}`}</span>
-          <span className={`timer${low ? ' low' : ''}`}>⏱ {fmt(left)}</span>
+          <span className={`timer${low ? ' low' : ''}`}>
+            <Icon name="clock" size={14} /> {fmt(left)}
+          </span>
           <span className="muted small">отвечено {answeredCount}</span>
         </div>
 
@@ -135,13 +139,38 @@ export function ExamPage() {
             className="btn"
             style={{ flex: 1 }}
             onClick={() => {
-              if (Object.keys(answers).length < variant.length && !confirm('Ответили не на все задания. Завершить?')) return;
-              finish(answers);
+              if (Object.keys(answers).length < variant.length) setAskFinish(true);
+              else finish(answers);
             }}
           >
             Завершить и проверить
           </button>
         </div>
+
+        {askFinish && (
+          <div className="modal-overlay" onClick={() => setAskFinish(false)}>
+            <div className="modal-box" onClick={(e) => e.stopPropagation()}>
+              <p style={{ margin: '0 0 12px', fontWeight: 600 }}>
+                Ответили не на все задания ({Object.keys(answers).length} из {variant.length}). Завершить экзамен?
+              </p>
+              <div className="row">
+                <button className="btn secondary" style={{ flex: 1 }} onClick={() => setAskFinish(false)}>
+                  Продолжить
+                </button>
+                <button
+                  className="btn"
+                  style={{ flex: 1 }}
+                  onClick={() => {
+                    setAskFinish(false);
+                    finish(answers);
+                  }}
+                >
+                  Завершить
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
       </div>
     );
   }
