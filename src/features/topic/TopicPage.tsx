@@ -5,6 +5,7 @@ import { toggleStudied, getStore, topicStats } from '../../lib/store';
 import { renderMarkdown } from '../../lib/md';
 import { SECTION_TITLES } from '../../types';
 import { TopicTrainerLink } from './TopicTrainerLink';
+import { Icon } from '../../components/Icon';
 
 export function TopicPage() {
   const { id } = useParams();
@@ -83,7 +84,7 @@ export function TopicPage() {
         <h2>Типичные ошибки на экзамене</h2>
         {topic.pitfalls.map((p, i) => (
           <div className="pitfall" key={i}>
-            <b>⚠</b> {p}
+            <Icon name="alert" size={15} /> {p}
           </div>
         ))}
       </div>
@@ -92,8 +93,9 @@ export function TopicPage() {
         <div className="card">
           <h2>Видео по теме</h2>
           {topic.videos.map((v) => (
-            <p key={v.url}>
-              🎬 <a href={v.url} target="_blank" rel="noreferrer">{v.title}</a>
+            <p key={v.url} className="video-line">
+              <Icon name="play" size={16} />{' '}
+              <a href={v.url} target="_blank" rel="noreferrer">{v.title}</a>
               {v.channel === 'поиск' && <span className="muted small"> (подборка видео по запросу)</span>}
             </p>
           ))}

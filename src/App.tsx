@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { HashRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { BottomNav } from './components/BottomNav';
+import { Icon } from './components/Icon';
 import { HomePage } from './features/home/HomePage';
 import { TopicsPage } from './features/topics/TopicsPage';
 import { TopicPage } from './features/topic/TopicPage';
@@ -24,7 +25,7 @@ function ThemeToggle() {
       title="Светлая/тёмная тема"
       onClick={() => setTheme((t) => (t === 'light' ? 'dark' : 'light'))}
     >
-      {theme === 'light' ? '🌙' : '☀️'}
+      <Icon name={theme === 'light' ? 'moon' : 'sun'} size={19} />
     </button>
   );
 }

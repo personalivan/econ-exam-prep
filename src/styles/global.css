@@ -185,8 +185,8 @@ button {
 }
 
 .bottom-nav .n-ico {
-  font-size: 19px;
-  line-height: 1.2;
+  display: grid;
+  place-items: center;
 }
 
 /* ---------- cards ---------- */
@@ -235,7 +235,10 @@ button {
 
 /* ---------- buttons ---------- */
 .btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   background: var(--accent-grad);
   color: #fff;
   border: none;
@@ -452,6 +455,9 @@ details.term .def {
 }
 
 .pitfall {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
   background: var(--warn-soft);
   border-radius: 12px;
   padding: 10px 14px;
@@ -459,8 +465,9 @@ details.term .def {
   font-size: 14px;
 }
 
-.pitfall b {
+.pitfall svg {
   color: var(--warn);
+  margin-top: 3px;
 }
 
 /* ---------- quiz ---------- */
@@ -701,6 +708,76 @@ details.term .def {
   font-weight: 700;
   letter-spacing: -0.01em;
   margin: 20px 0 6px;
+}
+
+.video-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.video-line svg {
+  color: var(--accent);
+  margin-top: 3px;
+}
+
+.lit-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.more-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0 -8px;
+}
+
+.more-list a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 8px;
+  border-radius: 12px;
+  color: var(--text);
+  transition: background 0.15s;
+}
+
+.more-list a:hover {
+  background: var(--surface-2);
+}
+
+.more-list a > svg:last-child {
+  margin-left: auto;
+  color: var(--text-2);
+}
+
+.more-list .mi {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.more-list .mt {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.more-list .mt-t {
+  font-weight: 600;
+  font-size: 14.5px;
+}
+
+.more-list .mt-d {
+  color: var(--text-2);
+  font-size: 12.5px;
 }
 
 @media (min-width: 700px) {

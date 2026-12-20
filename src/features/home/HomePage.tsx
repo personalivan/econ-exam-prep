@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { Icon } from '../../components/Icon';
 import { TOPICS } from '../../data/topics';
 import { EXAM } from '../../data/examPlan';
 import { getStore, topicStats, wrongQuestionIds } from '../../lib/store';
@@ -78,10 +79,10 @@ export function HomePage() {
 
       <div className="row wrap" style={{ marginTop: 10 }}>
         <Link to="/trener" className="btn secondary" style={{ flex: 1 }}>
-          🎯 Тренажёр
+          <Icon name="target" size={17} /> Тренажёр
         </Link>
         <Link to="/ekzamen" className="btn secondary" style={{ flex: 1 }}>
-          📝 Проба экзамена
+          <Icon name="clipboard" size={17} /> Проба экзамена
         </Link>
         {wrong > 0 && (
           <Link to="/trener" className="btn danger" style={{ flex: 1 }}>

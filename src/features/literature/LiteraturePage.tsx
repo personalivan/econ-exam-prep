@@ -1,4 +1,5 @@
 import { LITERATURE } from '../../data/literature';
+import { Icon } from '../../components/Icon';
 import { SECTION_TITLES } from '../../types';
 import type { Section } from '../../types';
 
@@ -28,8 +29,8 @@ export function LiteraturePage() {
                   </div>
                 </div>
                 {l.url && (
-                  <p className="small" style={{ marginTop: 6 }}>
-                    🔗{' '}
+                  <p className="small lit-link">
+                    <Icon name="link" size={14} />{' '}
                     <a href={l.url} target="_blank" rel="noreferrer">
                       Открыть онлайн
                     </a>

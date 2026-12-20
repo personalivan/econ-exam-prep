@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { Icon, type IconName } from '../../components/Icon';
 import { resetProgress } from '../../lib/store';
 import { EXAM } from '../../data/examPlan';
 
@@ -25,10 +26,27 @@ export function MorePage() {
 
       <div className="card">
         <h2>Разделы приложения</h2>
-        <p className="small">📚 <Link to="/temy">Все 29 тем программы</Link> — конспекты, термины, формулы, ошибки</p>
-        <p className="small">🧮 <Link to="/formuly">Шпаргалка формул</Link></p>
-        <p className="small">📖 <Link to="/literatura">Литература</Link> — 28 источников из программы</p>
-        <p className="small">📊 <Link to="/progress">Прогресс</Link> — статистика по темам и история пробных экзаменов</p>
+        <div className="more-list">
+          {(
+            [
+              { to: '/temy', icon: 'book' as IconName, t: 'Все 29 тем программы', d: 'конспекты, термины, формулы, ошибки' },
+              { to: '/formuly', icon: 'calculator' as IconName, t: 'Шпаргалка формул', d: 'все формулы на одной странице' },
+              { to: '/literatura', icon: 'cap' as IconName, t: 'Литература', d: '28 источников из программы' },
+              { to: '/progress', icon: 'chart' as IconName, t: 'Прогресс', d: 'статистика по темам и история экзаменов' },
+            ] as const
+          ).map((it) => (
+            <Link key={it.to} to={it.to}>
+              <span className="mi">
+                <Icon name={it.icon} size={18} />
+              </span>
+              <span className="mt">
+                <span className="mt-t">{it.t}</span>
+                <span className="mt-d">{it.d}</span>
+              </span>
+              <Icon name="arrowRight" size={15} />
+            </Link>
+          ))}
+        </div>
       </div>
 
       <div className="card">
