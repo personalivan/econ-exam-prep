@@ -43,6 +43,7 @@ export default function App() {
       <ScrollToTop />
       <div className="app">
         <header className="topbar">
+          <img src="./favicon.svg" alt="" className="logo" />
           <h1>Экономика и управление</h1>
           <ThemeToggle />
         </header>
